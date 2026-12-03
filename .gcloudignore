@@ -1,0 +1,16 @@
+.gcloudignore
+.git
+.gitignore
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+data/genie_v18
+docs/
+notebooks/
+tests/
+*.egg-info/
+*.pdf
+.DS_Store
+._*
